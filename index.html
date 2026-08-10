@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d54b31">
+  <title>Invertis University ERP - Fee Details</title>
+  <link rel="icon" href="assets/fevicon.png">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <div class="announcement" id="announcementBar">
+    <div class="announcement-track" id="announcementTrack">
+      <span>Announcement ☝</span>
+      <span>Welcome to Invertis University ERP</span>
+      <span>Fee payment portal</span>
+    </div>
+    <div class="student-name">SRASHTI RASTOGI</div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand"><img src="assets/ilogo.png" alt="Invertis University Bareilly"></div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-item">Admission P...</button>
+      <button class="nav-item">Academic</button>
+      <button class="nav-item active">Fees</button>
+      <button class="nav-item">Application</button>
+      <button class="nav-item">Application S...</button>
+      <div class="nav-dropdown">
+        <button class="nav-item" id="moreBtn">More <span>⌄</span></button>
+        <div class="dropdown-menu" id="moreMenu">
+          <button>Profile</button>
+          <button>Documents</button>
+          <button>Results</button>
+          <button>Logout</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="profile-wrap">
+      <img src="assets/profile.jpg" alt="Student profile" class="profile-photo">
+      <span class="profile-arrow">⌄</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="breadcrumb">
+      <button>⌂ My Home Page</button>
+      <span>/</span>
+      <button class="current">Fees</button>
+    </div>
+
+    <section class="fee-shell">
+      <div class="page-title">Fee Details</div>
+
+      <div class="fee-grid">
+<section class="panel">
+          <h2>Total Fee</h2>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Academic Year</th><th>Due Date</th><th>Description</th><th>Semester/Year</th><th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>Institute Fee</td><td>I</td><td>100,000.00</td></tr>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>Insurance Fee</td><td>I</td><td>300.00</td></tr>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>Note Book Fee</td><td>I</td><td>600.00</td></tr>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>Uniform Fee</td><td>I</td><td>5,000.00</td></tr>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>Examination Fee</td><td>I</td><td>5,000.00</td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>Bus Fees</td><td>II</td><td>23,000.00</td></tr>
+                <tr><td>25-26</td><td>19-Aug-2025</td><td>Bus Fees</td><td>III</td><td>23,000.00</td></tr>
+                <tr><td>25-26</td><td>10-Jul-2025</td><td>Institute Fee</td><td>III</td><td>100,000.00</td></tr>
+                <tr><td>25-26</td><td>10-Jul-2025</td><td>Examination Fee</td><td>III</td><td>6,000.00</td></tr>
+                <tr><td>25-26</td><td>10-Jul-2025</td><td>Insurance Fee</td><td>III</td><td>300.00</td></tr>
+                <tr><td>26-27</td><td>13-Jul-2026</td><td>Institute Fee</td><td>V</td><td>100,000.00</td></tr>
+                <tr><td>26-27</td><td>13-Jul-2026</td><td>Insurance Fee</td><td>V</td><td>300.00</td></tr>
+                <tr><td>26-27</td><td>13-Jul-2026</td><td>Examination Fee</td><td>V</td><td>6,000.00</td></tr>
+                <tr><td>26-27</td><td>13-Jul-2026</td><td>Bus Fees</td><td>V</td><td>24,000.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Payment Details</h2>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Academic Year</th><th>Paid Date</th><th>Semester/Year</th><th>Amount</th><th>Print</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>I</td><td>30,000.00</td><td><button class="print-btn" data-receipt="30,000.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>22-Jun-2024</td><td>I</td><td>5,000.00</td><td><button class="print-btn" data-receipt="5,000.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>I</td><td>10,000.00</td><td><button class="print-btn" data-receipt="10,000.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>I</td><td>300.00</td><td><button class="print-btn" data-receipt="300.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>I</td><td>600.00</td><td><button class="print-btn" data-receipt="600.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>I</td><td>5,000.00</td><td><button class="print-btn" data-receipt="5,000.00">▣</button></td></tr>
+                <tr><td>24-25</td><td>10-Aug-2024</td><td>II</td><td>23,000.00</td><td><button class="print-btn" data-receipt="23,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>19-Aug-2025</td><td>III</td><td>23,000.00</td><td><button class="print-btn" data-receipt="23,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>02-Sep-2025</td><td>III</td><td>6,000.00</td><td><button class="print-btn" data-receipt="6,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>16-Sep-2025</td><td>III</td><td>25,000.00</td><td><button class="print-btn" data-receipt="25,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>10-Nov-2025</td><td>III</td><td>25,000.00</td><td><button class="print-btn" data-receipt="25,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>02-Apr-2026</td><td>III</td><td>50,000.00</td><td><button class="print-btn" data-receipt="50,000.00">▣</button></td></tr>
+                <tr><td>25-26</td><td>28-Apr-2026</td><td>III</td><td>300.00</td><td><button class="print-btn" data-receipt="300.00">▣</button></td></tr>
+                <tr><td>26-27</td><td>13-Jul-2026</td><td>V</td><td>24,000.00</td><td><button class="print-btn" data-receipt="24,000.00">▣</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+              </div>
+
+      <div class="lower-grid">
+<section class="panel unpaid">
+          <h2>Unpaid Fee</h2>
+          <div class="table-scroll unpaid-scroll">
+            <table>
+              <thead>
+                <tr><th>Description</th><th>Semester/Year</th><th>Amount</th><th>Pay Amount</th><th>Select</th></tr>
+              </thead>
+              <tbody id="unpaidBody">
+                <tr data-amount="100000"><td>Institute Fee</td><td>V</td><td>100,000.00</td><td><input class="pay-input" value="100000.00" inputmode="decimal"></td><td><input class="fee-check" type="checkbox"></td></tr>
+                <tr data-amount="300"><td>Insurance Fee</td><td>V</td><td>300.00</td><td><input class="pay-input" value="300.00" inputmode="decimal"></td><td><input class="fee-check" type="checkbox"></td></tr>
+                <tr data-amount="6000"><td>Examination Fee</td><td>V</td><td>6,000.00</td><td><input class="pay-input" value="6000.00" inputmode="decimal"></td><td><input class="fee-check" type="checkbox"></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pay-footer">
+            <div>Total Amount : <strong id="totalAmount">0</strong></div>
+            <button class="pay-now" id="payNow">Pay Now!</button>
+          </div>
+        </section>
+
+        <section class="panel transactions">
+          <h2>Other Transactions</h2>
+          <div class="table-scroll transactions">
+            <table>
+              <thead>
+                <tr><th>Date</th><th>Description</th><th>Currency</th><th>Debit Amount</th><th>Credit Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>22-Jun-2024</td><td>Discount in Tuition</td><td>INR</td><td>0.00</td><td>60,000.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="note">
+        <b>Note:</b> Course fee payment cannot be combined with other fee payments. Transaction fee charges to be borne by cardholder for any payment.<br>
+        Transaction fee charges will not be refunded/ reversed under any circumstances for any refund/ reversal /chargeback and any other reasons.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ©2021 Invertis University, Invertis Village,Bareilly-Lucknow National Highway, NH-24, Bareilly-243123, Uttar Pradesh.
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Scroll to top">↑</button>
+
+  <div class="modal" id="paymentModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3>Payment Summary</h3>
+      <div id="paymentSummary"></div>
+      <div class="modal-total">Total: ₹<span id="modalTotal">0.00</span></div>
+      <button class="confirm-pay" id="confirmPay">Continue to Payment</button>
+    </div>
+  </div>
+
+  <script src="script.js?v=3"></script>
+
+</body>
+</html>
